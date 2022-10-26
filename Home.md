@@ -1,5 +1,5 @@
 tagari1942/quora wiki
 
-* ScriptAutoRunner設定<br>
-  Chrome用機能拡張
+* ScriptAutoRunner解説<br>
+  Chrome用機能拡張の設定
 
