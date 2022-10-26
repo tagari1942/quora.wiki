@@ -1,4 +1,4 @@
-tagari1942/quora wiki
+目次
 
 * [[ScriptAutoRunner設定|ScriptAutoRunner]]<br />
   インストールからスクリプトの設定。
